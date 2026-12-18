@@ -1,0 +1,1 @@
+{"description":"A clockwork card duel in a brass greenhouse — static, offline, no libraries.","name":"gear-and-bloom","private":true,"scripts":{"serve":"node serve.ts","test":"node --test test/logic.test.mjs"},"type":"module"}
